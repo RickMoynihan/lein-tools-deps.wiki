@@ -1,4 +1,4 @@
-### Why should I use `lein-tools-deps`
+### Why should I use `lein-tools-deps`?
 
 See the rationale in the [README](https://github.com/RickMoynihan/lein-tools-deps#why-use-leiningen-and-depsedn).
 
